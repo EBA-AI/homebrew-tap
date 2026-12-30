@@ -9,22 +9,22 @@ class AutoHouse < Formula
   on_macos do
     on_arm do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "4f89c46db135433120109153e0e71a2c88a784ad5395611881d8bbc33da1c3a2"
+      sha256 "03d2b32db851c641b6c904edf5492d2e222447d4b521c8a8905bac9640aaf021"
     end
     on_intel do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "4bb7d5efc4ffe0f918a1f15338acbf352b0db5a10675e1673c4a7cfca93a16b4"
+      sha256 "0075a58024219f2c7b4f3492adfbca580eaa0acd9886a72ba2df157dd180e4ec"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e5229c808ed7a078f50c7d4302f81da4d0daef9441ef6ea659840a85a55c598b"
+      sha256 "8c97db50b6b4d0d9c30a187b39abe1bd865b62def75cfe00ec0051eddd18dcda"
     end
     on_intel do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b217d621828c841975303f14fb8da2e37c285c945cd9a55d1e9a26c3e674c5ca"
+      sha256 "87116e36f8a78d2af1c1310a535f3b81c38e3ff8b453785f6236eb2d64fcb678"
     end
   end
 
