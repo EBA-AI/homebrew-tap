@@ -3,28 +3,28 @@ class AutoHouse < Formula
   GITHUB_REPO = "youba-eba/auto-house".freeze
 
   homepage "https://github.com/#{GITHUB_REPO}"
-  version "0.7.3"
+  version "0.7.4"
   license :cannot_represent # MITNC-1.1 ( see LICENSE )
 
   on_macos do
     on_arm do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "deb80886b69e4a156305a37b994b72cd7e000b649d4a0b881a7b879ba732aed2"
+      sha256 "63e7da76fc8a6aaf688f84685677a50d859832891f4bb8104ebeb412bcdbd5c4"
     end
     on_intel do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "19d570466a6d2da73d95fd5d5df4b2bf9ae2af699361ddbe7d1dd482cf8fc7e3"
+      sha256 "a5cc9e0ed46483e932ddd6ba4b7932d3c375341769d5b77fb88e7750810ebc50"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5ab2691357ab0b2f27e54a361bce6aca89fb889b0dd335481dec4c77a2bb2a7f"
+      sha256 "dd167e0a7377563a1904d02cf531ef17dd9cb4fb5e64eab168e3a9b10c0fc94d"
     end
     on_intel do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "16e35d65ef11cb0f3b945bb28cf5b418dc6ff85ec25b10349af5a63059e399c8"
+      sha256 "1cf5bb251d1dea73664cc6b5809f0c7dbb8c97200cf9da5a9c5c3c13fee5a662"
     end
   end
 
