@@ -1,30 +1,30 @@
 class AutoHouse < Formula
   desc "Standalone multi-language AST structural scanner, call tree, and scoped AI editor ( ah )"
-  GITHUB_REPO = "youba-eba/auto-house".freeze
+  GITHUB_REPO = "EBA-AI/auto-house".freeze
 
   homepage "https://github.com/#{GITHUB_REPO}"
-  version "0.7.4"
+  version "0.7.5"
   license :cannot_represent # MITNC-1.1 ( see LICENSE )
 
   on_macos do
     on_arm do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "63e7da76fc8a6aaf688f84685677a50d859832891f4bb8104ebeb412bcdbd5c4"
+      sha256 "d8785649f8fe77294bfef5a121e42daa9ceb5f996ca7e4807169229818eab651"
     end
     on_intel do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "a5cc9e0ed46483e932ddd6ba4b7932d3c375341769d5b77fb88e7750810ebc50"
+      sha256 "c2251c17ce4d14e59b848b956c1d4ab0d88fa38c78ff22bfcef5f1d1ec02d9b3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "dd167e0a7377563a1904d02cf531ef17dd9cb4fb5e64eab168e3a9b10c0fc94d"
+      sha256 "e759cd5bf7f1aba49b5f20b543a657ee2053f4b05330ac7c91e3e303a02b8a0c"
     end
     on_intel do
       url "https://github.com/#{GITHUB_REPO}/releases/download/v#{version}/auto-house-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1cf5bb251d1dea73664cc6b5809f0c7dbb8c97200cf9da5a9c5c3c13fee5a662"
+      sha256 "22c4ada71d07966eff306780ca7b6686d83fbd49343a7ecc7aa4c656599dd756"
     end
   end
 
